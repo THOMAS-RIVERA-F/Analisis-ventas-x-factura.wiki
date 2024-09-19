@@ -11,5 +11,14 @@ En este proyecto analizaremos un dataset dado por las ventas por factura en una 
 **Valor Monetario (M):** El valor total de las compras de un cliente. Un valor alto indica que el cliente gasta más dinero.
 
 
+## Columnas a emplear
+
+* Fecha de factura: Para calcular la recencia.
+
+* ID Cliente: Para agrupar los datos por cliente y calcular la frecuencia y monto total.
+
+* Monto: Para calcular el valor monetario.
+
+
 
 
