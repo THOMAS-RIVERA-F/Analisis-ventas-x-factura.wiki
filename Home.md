@@ -1,4 +1,5 @@
 Analisis-ventas-x-factura wiki!
+<br>
 En este proyecto analizaremos un dataset dado por las ventas por factura en una tienda del reino unido usando RFM, un método utilizado para analizar el valor del cliente y segmentarlos asi mismo, se utiliza comúnmente en el marketing de bases de datos y el marketing directo.
 
 
@@ -10,6 +11,7 @@ En este proyecto analizaremos un dataset dado por las ventas por factura en una 
 
 **Valor Monetario (M):** El valor total de las compras de un cliente. Un valor alto indica que el cliente gasta más dinero.
 
+<br>
 
 ## Columnas a emplear
 
