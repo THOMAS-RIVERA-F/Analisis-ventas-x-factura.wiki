@@ -1,7 +1,6 @@
 Analisis-ventas-x-factura wiki!
 En este proyecto analizaremos un dataset dado por las ventas por factura en una tienda del reino unido usando RFM, un método utilizado para analizar el valor del cliente y segmentarlos asi mismo, se utiliza comúnmente en el marketing de bases de datos y el marketing directo.
 
-![modelo RFM](https://mexico.unir.net/wp-content/uploads/sites/6/2024/06/Que-es-el-analisis-RFM-Un-modelo-clave-para-segmentar-clientes.jpg)
 
 ## RFM
 
